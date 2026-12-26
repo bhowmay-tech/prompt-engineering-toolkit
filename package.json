@@ -1,0 +1,17 @@
+{
+  "name": "prompt-engineering-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Template compiler, token estimator, heuristic rubric scorer, and A/B prompt comparator.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/prompt-engineering-toolkit.git"
+  }
+}

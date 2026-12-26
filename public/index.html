@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Prompt Engineering & Testing Toolkit — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MINOR 03 · AI Engineering</div>
+        <h1>Prompt Engineering & Testing Toolkit</h1>
+        <p class="subtitle">Evaluate prompt quality, token cost, template variables, and A/B variants.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <div class="grid">
+          <section class="card">
+            <h2>Variant A</h2>
+            <textarea id="a">Write about {{topic}}.</textarea>
+            <label>Variables (JSON)</label>
+            <input id="vars" value='{"topic":"RAG architectures"}' />
+          </section>
+          <section class="card">
+            <h2>Variant B</h2>
+            <textarea id="b">You are a senior AI architect. Given the context of {{topic}}, generate a concise Markdown table comparing 3 tradeoffs. Do not exceed 200 words. Include one example.</textarea>
+            <div class="row"><button id="runBtn">Compare Variants</button></div>
+            <div id="err" class="err"></div>
+          </section>
+        </div>
+        <section class="card" style="margin-top:18px"><h2>Evaluation Report</h2><div id="out"></div></section>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · prompt-engineering-toolkit</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

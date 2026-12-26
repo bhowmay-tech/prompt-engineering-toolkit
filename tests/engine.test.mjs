@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { comparePrompts, renderTemplate } from '../src/engine.mjs';
+test('interpolates variables and reports missing', () => { const r = renderTemplate('Hi {{name}} from {{city}}', { name: 'Gagan' }); assert.deepEqual(r.missing, ['city']); });
+test('prefers structured constrained prompt', () => { const r = comparePrompts('Explain AI.', 'You are a senior engineer. Context: AI. List 3 bullet steps in Markdown. Never exceed 100 words.', {}); assert.equal(r.winner, 'Variant B'); });
